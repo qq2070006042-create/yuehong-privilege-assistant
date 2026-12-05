@@ -1,0 +1,1378 @@
+{
+ "version": 1,
+ "generated": "2026-12-04",
+ "sources": {
+  "extractkit-builtin": {
+   "repo": "https://github.com/Subtle-profound/ExtractKit",
+   "license": "MIT",
+   "file": "app/src/main/kotlin/com/extractkit/app/ConfigGen.kt (BUILTIN_PROFILES)"
+  },
+  "extractkit99491-server": {
+   "repo": "https://github.com/Subtle-profound/ExtractKit-99491",
+   "license": "GPL-2.0",
+   "file": "app/src/main/kotlin/com/extractkit/app/ServerProfiles.kt (list)"
+  }
+ },
+ "profiles": [
+  {
+   "file": "ek-0001.json",
+   "name": "5.10.66-android12-9 / BTF-less",
+   "release": "5.10.66-android12-9-gc55fd18209d0",
+   "kernelKey": "5.10.66-gc55fd18209d0",
+   "prefix": "5.10.66-android12-9-gc55fd18209d0",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0002.json",
+   "name": "ALT-AN00 / 5.10.252-android12-9",
+   "release": "5.10.252-android12-9-g839eb53a56c3",
+   "kernelKey": "5.10.252-g839eb53a56c3",
+   "prefix": "5.10.252-android12-9-g839eb53a56c3",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0003.json",
+   "name": "HONOR PPG-AN00 / 6.6.118-android15-8",
+   "release": "6.6.118-android15-8-g554929766a0d-abogki544555896-4k",
+   "kernelKey": "6.6.118-g554929766a0d",
+   "prefix": "6.6.118-android15-8-g554929766a0d",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0004.json",
+   "name": "PPG-AN00 / 6.6.89-android15-8 (FW135)",
+   "release": "6.6.89-android15-8-g082e5a98dac1-abogki463734347-4k",
+   "kernelKey": "6.6.89-g082e5a98dac1",
+   "prefix": "6.6.89-android15-8-g082e5a98dac1",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0005.json",
+   "name": "AMG-AN00 / 6.1.157-android14-11",
+   "release": "6.1.157-android14-11-g2646292297b1",
+   "kernelKey": "6.1.157-g2646292297b1",
+   "prefix": "6.1.157-android14-11-g2646292297b1",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0006.json",
+   "name": "MTN-AN00/AN80 / 6.1.157-android14-11",
+   "release": "6.1.157-android14-11-g19a495a97bff",
+   "kernelKey": "6.1.157-g19a495a97bff",
+   "prefix": "6.1.157-android14-11-g19a495a97bff",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0007.json",
+   "name": "PPG-AN00 / 6.6.89-android15-8",
+   "release": "6.6.89-android15-8-g660f666ec112-abogki430809029-4k",
+   "kernelKey": "6.6.89-g660f666ec112",
+   "prefix": "6.6.89-android15-8-g660f666ec112",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0008.json",
+   "name": "SER-AN00 / AAK-AN00 / 6.6.118-android15-8",
+   "release": "6.6.118-android15-8-gf17133276a57-abogki518694926-4k",
+   "kernelKey": "6.6.118-gf17133276a57",
+   "prefix": "6.6.118-android15-8-gf17133276a57-abogki518694926-4k",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0009.json",
+   "name": "APH-AN00 / 6.12.58-android16-6",
+   "release": "6.12.58-android16-6-g3a7ac1674240-abogki541502914-4k",
+   "kernelKey": "6.12.58-g3a7ac1674240",
+   "prefix": "6.12.58-android16-6-g3a7ac1674240-abogki541502914-4k",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0010.json",
+   "name": "BVL-AN00 / 6.1.157-android14-11",
+   "release": "6.1.157-android14-11-g7d3922fade43",
+   "kernelKey": "6.1.157-g7d3922fade43",
+   "prefix": "6.1.157-android14-11-g7d3922fade43",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0011.json",
+   "name": "CGL-W60 / 6.1.157-android14-11",
+   "release": "6.1.157-android14-11-gaaa383620ebf",
+   "kernelKey": "6.1.157-gaaa383620ebf",
+   "prefix": "6.1.157-android14-11-gaaa383620ebf",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0012.json",
+   "name": "ELP-AN00 / 6.1.128-android14-11",
+   "release": "6.1.128-android14-11-gec1055c9cbb5",
+   "kernelKey": "6.1.128-gec1055c9cbb5",
+   "prefix": "6.1.128-android14-11-gec1055c9cbb5",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0013.json",
+   "name": "PTP-AN10 / 6.6.118-android15-8",
+   "release": "6.6.118-android15-8-ga812a1946391-abogki576098434-4k",
+   "kernelKey": "6.6.118-ga812a1946391",
+   "prefix": "6.6.118-android15-8-ga812a1946391-abogki576098434-4k",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0014.json",
+   "name": "PTP-AN10 / 6.6.89-android15-8",
+   "release": "6.6.89-android15-8-g9f1d85cc0389-abogki440235034-4k",
+   "kernelKey": "6.6.89-g9f1d85cc0389",
+   "prefix": "6.6.89-android15-8-g9f1d85cc0389-abogki440235034-4k",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0015.json",
+   "name": "ROD2-W09 / 6.1.157-android14-11",
+   "release": "6.1.157-android14-11-g8d63307071ad",
+   "kernelKey": "6.1.157-g8d63307071ad",
+   "prefix": "6.1.157-android14-11-g8d63307071ad",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0016.json",
+   "name": "6.1.128-android14-11",
+   "release": "6.1.128-android14-11-g52c266270871",
+   "kernelKey": "6.1.128-g52c266270871",
+   "prefix": "6.1.128-android14-11-g52c266270871",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0017.json",
+   "name": "6.12.58-g42fcf008ff5c (offsets-only)",
+   "release": "6.12.58-android16-6-g42fcf008ff5c-abogki504518581-4k",
+   "kernelKey": "6.12.58-g42fcf008ff5c",
+   "prefix": "6.12.58-android16-6-g42fcf008ff5c-abogki504518581-4k",
+   "source": "extractkit-builtin",
+   "offsetsOnly": true,
+   "needsCalibration": true
+  },
+  {
+   "file": "ek-0018.json",
+   "name": "6.12.58-g142ddad31e60 (offsets-only)",
+   "release": "6.12.58-android16-6-g142ddad31e60-abogki576095858-4k",
+   "kernelKey": "6.12.58-g142ddad31e60",
+   "prefix": "6.12.58-android16-6-g142ddad31e60-abogki576095858-4k",
+   "source": "extractkit-builtin",
+   "offsetsOnly": true,
+   "needsCalibration": true
+  },
+  {
+   "file": "ek-0019.json",
+   "name": "g45ea5e4bce8a (offsets-only)",
+   "release": "6.12.23-android16-5-g45ea5e4bce8a-abogki445100407-4k",
+   "kernelKey": "6.12.23-g45ea5e4bce8a",
+   "prefix": "6.12.23-android16-5-g45ea5e4bce8a-abogki445100407-4k",
+   "source": "extractkit-builtin",
+   "offsetsOnly": true,
+   "needsCalibration": true
+  },
+  {
+   "file": "ek-0020.json",
+   "name": "g459a4285ccf8 (offsets-only)",
+   "release": "6.12.58-android16-6-g459a4285ccf8-abogki532718632-4k",
+   "kernelKey": "6.12.58-g459a4285ccf8",
+   "prefix": "6.12.58-android16-6-g459a4285ccf8-abogki532718632-4k",
+   "source": "extractkit-builtin",
+   "offsetsOnly": true,
+   "needsCalibration": true
+  },
+  {
+   "file": "ek-0021.json",
+   "name": "gfde7767f6ef6 (offsets-only)",
+   "release": "6.12.38-android16-5-gfde7767f6ef6-abogki481467632-4k",
+   "kernelKey": "6.12.38-gfde7767f6ef6",
+   "prefix": "6.12.38-android16-5-gfde7767f6ef6-abogki481467632-4k",
+   "source": "extractkit-builtin",
+   "offsetsOnly": true,
+   "needsCalibration": true
+  },
+  {
+   "file": "ek-0022.json",
+   "name": "g7ae8ec909e03 (offsets-only)",
+   "release": "6.12.38-android16-5-g7ae8ec909e03-abogki471017112-4k",
+   "kernelKey": "6.12.38-g7ae8ec909e03",
+   "prefix": "6.12.38-android16-5-g7ae8ec909e03-abogki471017112-4k",
+   "source": "extractkit-builtin",
+   "offsetsOnly": true,
+   "needsCalibration": true
+  },
+  {
+   "file": "ek-0023.json",
+   "name": "gcd85666d7884 (offsets-only)",
+   "release": "6.12.23-android16-5-gcd85666d7884-abogki452537391-4k",
+   "kernelKey": "6.12.23-gcd85666d7884",
+   "prefix": "6.12.23-android16-5-gcd85666d7884-abogki452537391-4k",
+   "source": "extractkit-builtin",
+   "offsetsOnly": true,
+   "needsCalibration": true
+  },
+  {
+   "file": "ek-0024.json",
+   "name": "g3306a328b7be (offsets-only)",
+   "release": "6.1.157-android14-11-g3306a328b7be-abogki",
+   "kernelKey": "6.1.157-g3306a328b7be",
+   "prefix": "6.1.157-android14-11-g3306a328b7be-abogki",
+   "source": "extractkit-builtin",
+   "offsetsOnly": true,
+   "needsCalibration": true
+  },
+  {
+   "file": "ek-0025.json",
+   "name": "g77f76e323a02 (offsets-only)",
+   "release": "6.1.157-android14-11-g77f76e323a02-abogki",
+   "kernelKey": "6.1.157-g77f76e323a02",
+   "prefix": "6.1.157-android14-11-g77f76e323a02-abogki",
+   "source": "extractkit-builtin",
+   "offsetsOnly": true,
+   "needsCalibration": true
+  },
+  {
+   "file": "ek-0026.json",
+   "name": "BVL-AN16 / 6.1.157-android14-11",
+   "release": "6.1.157-android14-11-g84ffa64b710b-abogki564062290-4k",
+   "kernelKey": "6.1.157-g84ffa64b710b",
+   "prefix": "6.1.157-android14-11-g84ffa64b710b",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0027.json",
+   "name": "g40b1fd119d9b (offsets-only)",
+   "release": "6.1.128-android14-11-g40b1fd119d9b-abogki",
+   "kernelKey": "6.1.128-g40b1fd119d9b",
+   "prefix": "6.1.128-android14-11-g40b1fd119d9b-abogki",
+   "source": "extractkit-builtin",
+   "offsetsOnly": true,
+   "needsCalibration": true
+  },
+  {
+   "file": "ek-0028.json",
+   "name": "g54d40b4fb287 (offsets-only)",
+   "release": "6.1.99-android14-11-g54d40b4fb287-abogki",
+   "kernelKey": "6.1.99-g54d40b4fb287",
+   "prefix": "6.1.99-android14-11-g54d40b4fb287-abogki",
+   "source": "extractkit-builtin",
+   "offsetsOnly": true,
+   "needsCalibration": true
+  },
+  {
+   "file": "ek-0029.json",
+   "name": "g5859fbdba8c (offsets-only)",
+   "release": "6.1.99-android14-11-g5859fbdba8c-abogki",
+   "kernelKey": "6.1.99-g5859fbdba8c",
+   "prefix": "6.1.99-android14-11-g5859fbdba8c-abogki",
+   "source": "extractkit-builtin",
+   "offsetsOnly": true,
+   "needsCalibration": true
+  },
+  {
+   "file": "ek-0030.json",
+   "name": "gce84935796c9 (offsets-only)",
+   "release": "6.1.99-android14-11-gce84935796c9-abogki",
+   "kernelKey": "6.1.99-gce84935796c9",
+   "prefix": "6.1.99-android14-11-gce84935796c9-abogki",
+   "source": "extractkit-builtin",
+   "offsetsOnly": true,
+   "needsCalibration": true
+  },
+  {
+   "file": "ek-0031.json",
+   "name": "ge9da27488f45 (offsets-only)",
+   "release": "6.1.99-android14-11-ge9da27488f45-abogki",
+   "kernelKey": "6.1.99-ge9da27488f45",
+   "prefix": "6.1.99-android14-11-ge9da27488f45-abogki",
+   "source": "extractkit-builtin",
+   "offsetsOnly": true,
+   "needsCalibration": true
+  },
+  {
+   "file": "ek-0032.json",
+   "name": "g6484937db664 (offsets-only)",
+   "release": "6.6.58-android15-8-g6484937db664-abogki",
+   "kernelKey": "6.6.58-g6484937db664",
+   "prefix": "6.6.58-android15-8-g6484937db664-abogki",
+   "source": "extractkit-builtin",
+   "offsetsOnly": true,
+   "needsCalibration": true
+  },
+  {
+   "file": "ek-0033.json",
+   "name": "AAK-AN00 / 6.6.89-android15",
+   "release": "6.6.89-android15-8-g3c4937385c19-abogki455778110-4k",
+   "kernelKey": "6.6.89-g3c4937385c19",
+   "prefix": "6.6.89-android15-8-g3c4937385c19-abogki455778110-4k",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0034.json",
+   "name": "ABR-AN80 / 6.12.38-android16",
+   "release": "6.12.38-android16-5-g4b3671e1f5b7-abogki460618149-4k",
+   "kernelKey": "6.12.38-g4b3671e1f5b7",
+   "prefix": "6.12.38-android16-5-g4b3671e1f5b7-abogki460618149-4k",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0035.json",
+   "name": "ABR-L31 / 5.15.180-android13-8",
+   "release": "5.15.180-android13-8-00018-g9b2308ac0ad6-ab14563692",
+   "kernelKey": "5.15.180-g9b2308ac0ad6",
+   "prefix": "5.15.180-android13-8-00018-g9b2308ac0ad6",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0036.json",
+   "name": "ABR-N33 / 6.12.30-android16",
+   "release": "6.12.30-android16-5-ge3b2afa06218-ab14377253-4k",
+   "kernelKey": "6.12.30-ge3b2afa06218",
+   "prefix": "6.12.30-android16-5-ge3b2afa06218-ab14377253-4k",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0037.json",
+   "name": "AMG-AN00 / 6.1.99-android14",
+   "release": "6.1.99-android14-11-g5859fbdbad8c",
+   "kernelKey": "6.1.99-g5859fbdbad8c",
+   "prefix": "6.1.99-android14-11-g5859fbdbad8c",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0038.json",
+   "name": "AMM-AN00 / 5.15.180-android13 · 928f00c",
+   "release": "5.15.180-android13-8-g928f00c79361",
+   "kernelKey": "5.15.180-g928f00c79361",
+   "prefix": "5.15.180-android13-8-g928f00c79361",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0039.json",
+   "name": "AMM-AN00 / 5.15.180-android13 · 21603b4",
+   "release": "5.15.180-android13-8-g21603b4ea1f9",
+   "kernelKey": "5.15.180-g21603b4ea1f9",
+   "prefix": "5.15.180-android13-8-g21603b4ea1f9",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0040.json",
+   "name": "AMM-TN00 / 5.15.180-android13 · 4961434",
+   "release": "5.15.180-android13-8-g4961434d9598",
+   "kernelKey": "5.15.180-g4961434d9598",
+   "prefix": "5.15.180-android13-8-g4961434d9598",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0041.json",
+   "name": "AMM-TN00 / 5.15.180-android13 · 09f8933",
+   "release": "5.15.180-android13-8-g09f89336e371",
+   "kernelKey": "5.15.180-g09f89336e371",
+   "prefix": "5.15.180-android13-8-g09f89336e371",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0042.json",
+   "name": "AMP-AN10 / 6.1.128-android14 · 286b85f",
+   "release": "6.1.128-android14-11-g286b85f34ae5",
+   "kernelKey": "6.1.128-g286b85f34ae5",
+   "prefix": "6.1.128-android14-11-g286b85f34ae5",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0043.json",
+   "name": "AMP-AN10 / 6.1.128-android14 · bfe6fb3",
+   "release": "6.1.128-android14-11-gbfe6fb35bc83",
+   "kernelKey": "6.1.128-gbfe6fb35bc83",
+   "prefix": "6.1.128-android14-11-gbfe6fb35bc83",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0044.json",
+   "name": "AMP-AN10 / 6.1.128-android14 · 0741060",
+   "release": "6.1.128-android14-11-g07410607dc1c",
+   "kernelKey": "6.1.128-g07410607dc1c",
+   "prefix": "6.1.128-android14-11-g07410607dc1c",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0045.json",
+   "name": "AMP-AN10 / 6.1.128-android14 · faedf8d",
+   "release": "6.1.128-android14-11-gfaedf8de5b24",
+   "kernelKey": "6.1.128-gfaedf8de5b24",
+   "prefix": "6.1.128-android14-11-gfaedf8de5b24",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0046.json",
+   "name": "BKQ-LGRP1 / 6.12.23-android16",
+   "release": "6.12.23-android16-5-g52ffb60eb2fc-abogki436399202-4k",
+   "kernelKey": "6.12.23-g52ffb60eb2fc",
+   "prefix": "6.12.23-android16-5-g52ffb60eb2fc-abogki436399202-4k",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0047.json",
+   "name": "BKQ-N49 / 6.12.23-android16 · a5f232d",
+   "release": "6.12.23-android16-5-ga5f232d1ead0-ab14083253-4k",
+   "kernelKey": "6.12.23-ga5f232d1ead0",
+   "prefix": "6.12.23-android16-5-ga5f232d1ead0-ab14083253-4k",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0048.json",
+   "name": "BKQ-N49 / 6.12.38-android16 · 0de425e",
+   "release": "6.12.38-android16-5-g0de425e73a77-ab14804637-4k",
+   "kernelKey": "6.12.38-g0de425e73a77",
+   "prefix": "6.12.38-android16-5-g0de425e73a77-ab14804637-4k",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0049.json",
+   "name": "BKQ-N49 / 6.12.23-android16 · 13404bb",
+   "release": "6.12.23-android16-5-g13404bb4d51d-ab14275538-4k",
+   "kernelKey": "6.12.23-g13404bb4d51d",
+   "prefix": "6.12.23-android16-5-g13404bb4d51d-ab14275538-4k",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0050.json",
+   "name": "BKQ-N49 / 6.12.38-android16 · f69ca77",
+   "release": "6.12.38-android16-5-gf69ca77783f8-ab14605663-4k",
+   "kernelKey": "6.12.38-gf69ca77783f8",
+   "prefix": "6.12.38-android16-5-gf69ca77783f8-ab14605663-4k",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0051.json",
+   "name": "BKQ-N49 / 6.12.38-android16 · d01bd4b",
+   "release": "6.12.38-android16-5-gd01bd4be3dda-ab14423277-4k",
+   "kernelKey": "6.12.38-gd01bd4be3dda",
+   "prefix": "6.12.38-android16-5-gd01bd4be3dda-ab14423277-4k",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0052.json",
+   "name": "BRM-AN00 / 6.18.21-android17",
+   "release": "6.18.21-android17-5-ge186062ea75f-abogki564062290-4k",
+   "kernelKey": "6.18.21-ge186062ea75f",
+   "prefix": "6.18.21-android17-5-ge186062ea75f-abogki564062290-4k",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0053.json",
+   "name": "BSN-AN10 / 6.12.58-android16",
+   "release": "6.12.58-android16-6-g1439620c9496-abogki524512671-4k",
+   "kernelKey": "6.12.58-g1439620c9496",
+   "prefix": "6.12.58-android16-6-g1439620c9496-abogki524512671-4k",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0054.json",
+   "name": "BSN-N31 / 6.12.58-android16",
+   "release": "6.12.58-android16-6-g50d6c2424b3a-ab15726793-4k",
+   "kernelKey": "6.12.58-g50d6c2424b3a",
+   "prefix": "6.12.58-android16-6-g50d6c2424b3a-ab15726793-4k",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0055.json",
+   "name": "BSN-N51 / 6.12.58-android16",
+   "release": "6.12.58-android16-6-g09eda8c8505a-ab15950084-4k",
+   "kernelKey": "6.12.58-g09eda8c8505a",
+   "prefix": "6.12.58-android16-6-g09eda8c8505a-ab15950084-4k",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0056.json",
+   "name": "BVL-AN20HP / 6.1.128-android14 · 84f1d56",
+   "release": "6.1.128-android14-11-g84f1d56830ff",
+   "kernelKey": "6.1.128-g84f1d56830ff",
+   "prefix": "6.1.128-android14-11-g84f1d56830ff",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0057.json",
+   "name": "BVL-AN20HP / 6.1.128-android14 · d4936c4",
+   "release": "6.1.128-android14-11-gd4936c483bc7",
+   "kernelKey": "6.1.128-gd4936c483bc7",
+   "prefix": "6.1.128-android14-11-gd4936c483bc7",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0058.json",
+   "name": "BVL-AN20HP / 6.1.99-android14",
+   "release": "6.1.99-android14-11-g7c11f5fcbcdb",
+   "kernelKey": "6.1.99-g7c11f5fcbcdb",
+   "prefix": "6.1.99-android14-11-g7c11f5fcbcdb",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0059.json",
+   "name": "BVL-N19 / 6.1.157-android14 · 3416ba8",
+   "release": "6.1.157-android14-11-g3416ba8f00e3-ab15314546",
+   "kernelKey": "6.1.157-g3416ba8f00e3",
+   "prefix": "6.1.157-android14-11-g3416ba8f00e3-ab15314546",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0060.json",
+   "name": "BVL-N19 / 6.1.128-android14",
+   "release": "6.1.128-android14-11-g58deda01e47b-ab14263620",
+   "kernelKey": "6.1.128-g58deda01e47b",
+   "prefix": "6.1.128-android14-11-g58deda01e47b-ab14263620",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0061.json",
+   "name": "BVL-N19 / 6.1.157-android14 · c7dd3fa",
+   "release": "6.1.157-android14-11-gc7dd3fa941b3-ab15371444",
+   "kernelKey": "6.1.157-gc7dd3fa941b3",
+   "prefix": "6.1.157-android14-11-gc7dd3fa941b3-ab15371444",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0062.json",
+   "name": "CLE-AN00 / 6.1.128-android14",
+   "release": "6.1.128-android14-11-ge9da27488f45",
+   "kernelKey": "6.1.128-ge9da27488f45",
+   "prefix": "6.1.128-android14-11-ge9da27488f45",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0063.json",
+   "name": "JDY-L43P / 6.6.118-android15",
+   "release": "6.6.118-android15-8-g8b54898e6705-4k",
+   "kernelKey": "6.6.118-g8b54898e6705",
+   "prefix": "6.6.118-android15-8-g8b54898e6705-4k",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0064.json",
+   "name": "MAA-AN10 / 5.15.180-android13",
+   "release": "5.15.180-android13-8-gb652f2620acb",
+   "kernelKey": "5.15.180-gb652f2620acb",
+   "prefix": "5.15.180-android13-8-gb652f2620acb",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0065.json",
+   "name": "MAG-AN00 / 5.15.180-android13",
+   "release": "5.15.180-android13-8-g938a6e3184bd",
+   "kernelKey": "5.15.180-g938a6e3184bd",
+   "prefix": "5.15.180-android13-8-g938a6e3184bd",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0066.json",
+   "name": "PGT-AN10 / 5.15.180-android13 · 1c54d61",
+   "release": "5.15.180-android13-8-g1c54d617912d",
+   "kernelKey": "5.15.180-g1c54d617912d",
+   "prefix": "5.15.180-android13-8-g1c54d617912d",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0067.json",
+   "name": "PGT-AN10 / 5.15.180-android13 · 49611f0",
+   "release": "5.15.180-android13-8-g49611f0c0136",
+   "kernelKey": "5.15.180-g49611f0c0136",
+   "prefix": "5.15.180-android13-8-g49611f0c0136",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0068.json",
+   "name": "ROL-W00 / 6.1.157-android14",
+   "release": "6.1.157-android14-11-g325066eea80d",
+   "kernelKey": "6.1.157-g325066eea80d",
+   "prefix": "6.1.157-android14-11-g325066eea80d",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0069.json",
+   "name": "5.15.123-android13",
+   "release": "5.15.123-android13-8-gf1f05f80aabb",
+   "kernelKey": "5.15.123-gf1f05f80aabb",
+   "prefix": "5.15.123-android13-8-gf1f05f80aabb",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0070.json",
+   "name": "6.1.157-android14",
+   "release": "6.1.157-android14-11-g8ed20bdebf81",
+   "kernelKey": "6.1.157-g8ed20bdebf81",
+   "prefix": "6.1.157-android14-11-g8ed20bdebf81",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0071.json",
+   "name": "6.1.99-android14",
+   "release": "6.1.99-android14-11-gd6fcc757629f",
+   "kernelKey": "6.1.99-gd6fcc757629f",
+   "prefix": "6.1.99-android14-11-gd6fcc757629f",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0072.json",
+   "name": "VKP-N39 / 6.6.118-android15",
+   "release": "6.6.118-android15-8-gc901ea41aa32-ab15981388-4k",
+   "kernelKey": "6.6.118-gc901ea41aa32",
+   "prefix": "6.6.118-android15-8-gc901ea41aa32-ab15981388-4k",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0073.json",
+   "name": "WKL-AN80 / 6.18.21-android17",
+   "release": "6.18.21-android17-5-g928d1bb4f1d7-abogki542339678-4k",
+   "kernelKey": "6.18.21-g928d1bb4f1d7",
+   "prefix": "6.18.21-android17-5-g928d1bb4f1d7-abogki542339678-4k",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0074.json",
+   "name": "WKL-N59 / 6.18.21-android17",
+   "release": "6.18.21-android17-5-g52885947a517-ab16374447-4k",
+   "kernelKey": "6.18.21-g52885947a517",
+   "prefix": "6.18.21-android17-5-g52885947a517-ab16374447-4k",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0075.json",
+   "name": "YAG-W10 / 5.15.180-android13",
+   "release": "5.15.180-android13-8-g69dabf204ec1",
+   "kernelKey": "5.15.180-g69dabf204ec1",
+   "prefix": "5.15.180-android13-8-g69dabf204ec1",
+   "source": "extractkit-builtin",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0076.json",
+   "name": "AGI-AN00 / 5.10.236-android12-9 · 89ae048",
+   "release": "5.10.236-android12-9-gfb0096ef85d2",
+   "kernelKey": "5.10.236-gfb0096ef85d2",
+   "prefix": "5.10.236-android12-9-gfb0096ef85d2",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0077.json",
+   "name": "BRP-AN00 / 5.10.198-android12-9 · 5f5c083",
+   "release": "5.10.198-android12-9-g9ed30d31c28f",
+   "kernelKey": "5.10.198-g9ed30d31c28f",
+   "prefix": "5.10.198-android12-9-g9ed30d31c28f",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0078.json",
+   "name": "BRP-N21 / 5.10.198-android12-9-00042 · 75a53d4",
+   "release": "5.10.198-android12-9-00042-g0d138ba1ecc5-ab11991821",
+   "kernelKey": "5.10.198-g0d138ba1ecc5",
+   "prefix": "5.10.198-android12-9-00042-g0d138ba1ecc5-ab11991821",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0079.json",
+   "name": "BRP-N21 / 5.10.252-android12-9-00009 · 7d18c61",
+   "release": "5.10.252-android12-9-00009-gf960ed27302b-ab15212796",
+   "kernelKey": "5.10.252-gf960ed27302b",
+   "prefix": "5.10.252-android12-9-00009-gf960ed27302b-ab15212796",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0080.json",
+   "name": "BRP-N21 / 5.10.236-android12-9-00006 · daffbc2",
+   "release": "5.10.236-android12-9-00006-g71f3aedc8b92-ab14427738",
+   "kernelKey": "5.10.236-g71f3aedc8b92",
+   "prefix": "5.10.236-android12-9-00006-g71f3aedc8b92-ab14427738",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0081.json",
+   "name": "BRP-N23 / 5.10.226-android12-9-00051 · 7dbf423",
+   "release": "5.10.226-android12-9-00051-ga13323220e07-ab12931418",
+   "kernelKey": "5.10.226-ga13323220e07",
+   "prefix": "5.10.226-android12-9-00051-ga13323220e07-ab12931418",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0082.json",
+   "name": "BRP-N23 / 5.10.218-android12-9-00060 · 9f75c92",
+   "release": "5.10.218-android12-9-00060-g821a11a160ed-ab12930949",
+   "kernelKey": "5.10.218-g821a11a160ed",
+   "prefix": "5.10.218-android12-9-00060-g821a11a160ed-ab12930949",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0083.json",
+   "name": "BRP-N23 / 5.10.218-android12-9-00041 · ad8d9ea",
+   "release": "5.10.218-android12-9-00041-g124993efd06e-ab12385094",
+   "kernelKey": "5.10.218-g124993efd06e",
+   "prefix": "5.10.218-android12-9-00041-g124993efd06e-ab12385094",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0084.json",
+   "name": "BRP-N23 / 5.10.226-android12-9-00064 · f1702fb",
+   "release": "5.10.226-android12-9-00064-gea4a6f067d3f-ab12969919",
+   "kernelKey": "5.10.226-gea4a6f067d3f",
+   "prefix": "5.10.226-android12-9-00064-gea4a6f067d3f-ab12969919",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0085.json",
+   "name": "BRP-TN00 / 5.10.209-android12-9 · 20a6e3c",
+   "release": "5.10.209-android12-9-gff94831502de",
+   "kernelKey": "5.10.209-gff94831502de",
+   "prefix": "5.10.209-android12-9-gff94831502de",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0086.json",
+   "name": "BRP-TN00 / 5.10.236-android12-9 · 2126b30",
+   "release": "5.10.236-android12-9-gf6010a2c8c91",
+   "kernelKey": "5.10.236-gf6010a2c8c91",
+   "prefix": "5.10.236-android12-9-gf6010a2c8c91",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0087.json",
+   "name": "BRP-TN00 / 5.10.236-android12-9 · 2158d2d",
+   "release": "5.10.236-android12-9-g25b49f2f55c3",
+   "kernelKey": "5.10.236-g25b49f2f55c3",
+   "prefix": "5.10.236-android12-9-g25b49f2f55c3",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0088.json",
+   "name": "BRP-TN00 / 5.10.226-android12-9 · 2323ec4",
+   "release": "5.10.226-android12-9-g6f07aaff1070",
+   "kernelKey": "5.10.226-g6f07aaff1070",
+   "prefix": "5.10.226-android12-9-g6f07aaff1070",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0089.json",
+   "name": "BRP-TN00 / 5.10.209-android12-9 · 4191afe",
+   "release": "5.10.209-android12-9-g3abe7b356608",
+   "kernelKey": "5.10.209-g3abe7b356608",
+   "prefix": "5.10.209-android12-9-g3abe7b356608",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0090.json",
+   "name": "BRP-TN00 / 5.10.209-android12-9 · 43ac697",
+   "release": "5.10.209-android12-9-g2467314e07ed",
+   "kernelKey": "5.10.209-g2467314e07ed",
+   "prefix": "5.10.209-android12-9-g2467314e07ed",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0091.json",
+   "name": "BRP-TN00 / 5.10.226-android12-9 · 49c8cc3",
+   "release": "5.10.226-android12-9-g4f68a86f7df1",
+   "kernelKey": "5.10.226-g4f68a86f7df1",
+   "prefix": "5.10.226-android12-9-g4f68a86f7df1",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0092.json",
+   "name": "BRP-TN00 / 5.10.236-android12-9 · 6de6910",
+   "release": "5.10.236-android12-9-g4c1abb41143c",
+   "kernelKey": "5.10.236-g4c1abb41143c",
+   "prefix": "5.10.236-android12-9-g4c1abb41143c",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0093.json",
+   "name": "BRP-TN00 / 5.10.236-android12-9 · 6f5bcd1",
+   "release": "5.10.236-android12-9-g282b5be2f1e7",
+   "kernelKey": "5.10.236-g282b5be2f1e7",
+   "prefix": "5.10.236-android12-9-g282b5be2f1e7",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0094.json",
+   "name": "BRP-TN00 / 5.10.226-android12-9 · 7dea006",
+   "release": "5.10.226-android12-9-gd118e0c61d77",
+   "kernelKey": "5.10.226-gd118e0c61d77",
+   "prefix": "5.10.226-android12-9-gd118e0c61d77",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0095.json",
+   "name": "BRP-TN00 / 5.10.209-android12-9 · 815a7c2",
+   "release": "5.10.209-android12-9-gd8792c1b1e6c",
+   "kernelKey": "5.10.209-gd8792c1b1e6c",
+   "prefix": "5.10.209-android12-9-gd8792c1b1e6c",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0096.json",
+   "name": "BRP-TN00 / 5.10.252-android12-9 · bd1cafd",
+   "release": "5.10.252-android12-9-gc44b5448b117",
+   "kernelKey": "5.10.252-gc44b5448b117",
+   "prefix": "5.10.252-android12-9-gc44b5448b117",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0097.json",
+   "name": "BRP-TN00 / 5.10.209-android12-9 · ca58b59",
+   "release": "5.10.209-android12-9-g3e3689f36922",
+   "kernelKey": "5.10.209-g3e3689f36922",
+   "prefix": "5.10.209-android12-9-g3e3689f36922",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0098.json",
+   "name": "BRP-TN00 / 5.10.209-android12-9 · edd649a",
+   "release": "5.10.209-android12-9-g2035a035ac7c",
+   "kernelKey": "5.10.209-g2035a035ac7c",
+   "prefix": "5.10.209-android12-9-g2035a035ac7c",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0099.json",
+   "name": "BRP-TN00 / 5.10.198-android12-9 · fa2a484",
+   "release": "5.10.198-android12-9-gfb773659efb4",
+   "kernelKey": "5.10.198-gfb773659efb4",
+   "prefix": "5.10.198-android12-9-gfb773659efb4",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0100.json",
+   "name": "REP-AN00 / 5.10.236-android12-9 · 8f63996",
+   "release": "5.10.236-android12-9-g3c84ac3cc469",
+   "kernelKey": "5.10.236-g3c84ac3cc469",
+   "prefix": "5.10.236-android12-9-g3c84ac3cc469",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0101.json",
+   "name": "X / 5.10.236-android12-9 · 8345f87",
+   "release": "5.10.236-android12-9-g4b262e5255ed",
+   "kernelKey": "5.10.236-g4b262e5255ed",
+   "prefix": "5.10.236-android12-9-g4b262e5255ed",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0102.json",
+   "name": "5.10.236-android12-9-g5afe806bc80f",
+   "release": "5.10.236-android12-9-g5afe806bc80f",
+   "kernelKey": "5.10.236-g5afe806bc80f",
+   "prefix": "5.10.236-android12-9-g5afe806bc80f",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0103.json",
+   "name": "5.10.236-android12-9-g5e30cbf835b9",
+   "release": "5.10.236-android12-9-g5e30cbf835b9",
+   "kernelKey": "5.10.236-g5e30cbf835b9",
+   "prefix": "5.10.236-android12-9-g5e30cbf835b9",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0104.json",
+   "name": "5.10.236-android12-9-gb1fcd3acc7e4",
+   "release": "5.10.236-android12-9-gb1fcd3acc7e4",
+   "kernelKey": "5.10.236-gb1fcd3acc7e4",
+   "prefix": "5.10.236-android12-9-gb1fcd3acc7e4",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0105.json",
+   "name": "5.15.149-android13-8-g2a3792e3859a",
+   "release": "5.15.149-android13-8-g2a3792e3859a",
+   "kernelKey": "5.15.149-g2a3792e3859a",
+   "prefix": "5.15.149-android13-8-g2a3792e3859a",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0106.json",
+   "name": "5.15.167-android13-8-00019-g16f76b9f892d-ab13551703",
+   "release": "5.15.167-android13-8-00019-g16f76b9f892d-ab13551703",
+   "kernelKey": "5.15.167-g16f76b9f892d",
+   "prefix": "5.15.167-android13-8-00019-g16f76b9f892d-ab13551703",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0107.json",
+   "name": "5.15.180-android13-8-00013-ge41b7a3e22fa-ab14313251",
+   "release": "5.15.180-android13-8-00013-ge41b7a3e22fa-ab14313251",
+   "kernelKey": "5.15.180-ge41b7a3e22fa",
+   "prefix": "5.15.180-android13-8-00013-ge41b7a3e22fa-ab14313251",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0108.json",
+   "name": "5.15.180-android13-8-g071a30459b61",
+   "release": "5.15.180-android13-8-g071a30459b61",
+   "kernelKey": "5.15.180-g071a30459b61",
+   "prefix": "5.15.180-android13-8-g071a30459b61",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0109.json",
+   "name": "5.15.180-android13-8-g07f0da71312a",
+   "release": "5.15.180-android13-8-g07f0da71312a",
+   "kernelKey": "5.15.180-g07f0da71312a",
+   "prefix": "5.15.180-android13-8-g07f0da71312a",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0110.json",
+   "name": "5.15.180-android13-8-g09f7f2722dca",
+   "release": "5.15.180-android13-8-g09f7f2722dca",
+   "kernelKey": "5.15.180-g09f7f2722dca",
+   "prefix": "5.15.180-android13-8-g09f7f2722dca",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0111.json",
+   "name": "5.15.180-android13-8-g22a8570e0981",
+   "release": "5.15.180-android13-8-g22a8570e0981",
+   "kernelKey": "5.15.180-g22a8570e0981",
+   "prefix": "5.15.180-android13-8-g22a8570e0981",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0112.json",
+   "name": "5.15.180-android13-8-g2c499af1a264",
+   "release": "5.15.180-android13-8-g2c499af1a264",
+   "kernelKey": "5.15.180-g2c499af1a264",
+   "prefix": "5.15.180-android13-8-g2c499af1a264",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0113.json",
+   "name": "5.15.180-android13-8-g7917d38a4f49",
+   "release": "5.15.180-android13-8-g7917d38a4f49",
+   "kernelKey": "5.15.180-g7917d38a4f49",
+   "prefix": "5.15.180-android13-8-g7917d38a4f49",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0114.json",
+   "name": "5.15.180-android13-8-g8ae842e92084",
+   "release": "5.15.180-android13-8-g8ae842e92084",
+   "kernelKey": "5.15.180-g8ae842e92084",
+   "prefix": "5.15.180-android13-8-g8ae842e92084",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0115.json",
+   "name": "5.15.180-android13-8-g938216a63176",
+   "release": "5.15.180-android13-8-g938216a63176",
+   "kernelKey": "5.15.180-g938216a63176",
+   "prefix": "5.15.180-android13-8-g938216a63176",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0116.json",
+   "name": "5.15.180-android13-8-g960039f48146",
+   "release": "5.15.180-android13-8-g960039f48146",
+   "kernelKey": "5.15.180-g960039f48146",
+   "prefix": "5.15.180-android13-8-g960039f48146",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0117.json",
+   "name": "5.15.180-android13-8-gad19eb70e56f",
+   "release": "5.15.180-android13-8-gad19eb70e56f",
+   "kernelKey": "5.15.180-gad19eb70e56f",
+   "prefix": "5.15.180-android13-8-gad19eb70e56f",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0118.json",
+   "name": "5.15.180-android13-8-gb38e0543c51b",
+   "release": "5.15.180-android13-8-gb38e0543c51b",
+   "kernelKey": "5.15.180-gb38e0543c51b",
+   "prefix": "5.15.180-android13-8-gb38e0543c51b",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0119.json",
+   "name": "5.15.180-android13-8-ge5d92b9375d9",
+   "release": "5.15.180-android13-8-ge5d92b9375d9",
+   "kernelKey": "5.15.180-ge5d92b9375d9",
+   "prefix": "5.15.180-android13-8-ge5d92b9375d9",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0120.json",
+   "name": "5.15.194-android13-8-00038-g853eb7b6b965-ab15936612",
+   "release": "5.15.194-android13-8-00038-g853eb7b6b965-ab15936612",
+   "kernelKey": "5.15.194-g853eb7b6b965",
+   "prefix": "5.15.194-android13-8-00038-g853eb7b6b965-ab15936612",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0121.json",
+   "name": "5.15.194-android13-8-gf9531cc1b747",
+   "release": "5.15.194-android13-8-gf9531cc1b747",
+   "kernelKey": "5.15.194-gf9531cc1b747",
+   "prefix": "5.15.194-android13-8-gf9531cc1b747",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0122.json",
+   "name": "6.1.128-android14-11-g2e1f0741dafb",
+   "release": "6.1.128-android14-11-g2e1f0741dafb",
+   "kernelKey": "6.1.128-g2e1f0741dafb",
+   "prefix": "6.1.128-android14-11-g2e1f0741dafb",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0123.json",
+   "name": "6.1.128-android14-11-g381605ee9183",
+   "release": "6.1.128-android14-11-g381605ee9183",
+   "kernelKey": "6.1.128-g381605ee9183",
+   "prefix": "6.1.128-android14-11-g381605ee9183",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0124.json",
+   "name": "6.1.128-android14-11-g57b20c2d49d7",
+   "release": "6.1.128-android14-11-g57b20c2d49d7",
+   "kernelKey": "6.1.128-g57b20c2d49d7",
+   "prefix": "6.1.128-android14-11-g57b20c2d49d7",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0125.json",
+   "name": "6.1.128-android14-11-g596614dcf4e5",
+   "release": "6.1.128-android14-11-g596614dcf4e5",
+   "kernelKey": "6.1.128-g596614dcf4e5",
+   "prefix": "6.1.128-android14-11-g596614dcf4e5",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0126.json",
+   "name": "6.1.128-android14-11-g8a8057dbf350",
+   "release": "6.1.128-android14-11-g8a8057dbf350",
+   "kernelKey": "6.1.128-g8a8057dbf350",
+   "prefix": "6.1.128-android14-11-g8a8057dbf350",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0127.json",
+   "name": "6.1.128-android14-11-g8d7bc68859dd",
+   "release": "6.1.128-android14-11-g8d7bc68859dd",
+   "kernelKey": "6.1.128-g8d7bc68859dd",
+   "prefix": "6.1.128-android14-11-g8d7bc68859dd",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0128.json",
+   "name": "6.1.128-android14-11-gaaa15404bb29",
+   "release": "6.1.128-android14-11-gaaa15404bb29",
+   "kernelKey": "6.1.128-gaaa15404bb29",
+   "prefix": "6.1.128-android14-11-gaaa15404bb29",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0129.json",
+   "name": "6.1.128-android14-11-gc585320ca098",
+   "release": "6.1.128-android14-11-gc585320ca098",
+   "kernelKey": "6.1.128-gc585320ca098",
+   "prefix": "6.1.128-android14-11-gc585320ca098",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0130.json",
+   "name": "6.1.128-android14-11-gd0ee42e13a99",
+   "release": "6.1.128-android14-11-gd0ee42e13a99",
+   "kernelKey": "6.1.128-gd0ee42e13a99",
+   "prefix": "6.1.128-android14-11-gd0ee42e13a99",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0131.json",
+   "name": "6.1.128-android14-11-gd7b661beae66",
+   "release": "6.1.128-android14-11-gd7b661beae66",
+   "kernelKey": "6.1.128-gd7b661beae66",
+   "prefix": "6.1.128-android14-11-gd7b661beae66",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0132.json",
+   "name": "6.1.128-android14-11-ge8ada4cc16eb",
+   "release": "6.1.128-android14-11-ge8ada4cc16eb",
+   "kernelKey": "6.1.128-ge8ada4cc16eb",
+   "prefix": "6.1.128-android14-11-ge8ada4cc16eb",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0133.json",
+   "name": "6.1.128-android14-11-gf6e434d8d392",
+   "release": "6.1.128-android14-11-gf6e434d8d392",
+   "kernelKey": "6.1.128-gf6e434d8d392",
+   "prefix": "6.1.128-android14-11-gf6e434d8d392",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0134.json",
+   "name": "6.1.157-android14-11-gfee80b7e8756",
+   "release": "6.1.157-android14-11-gfee80b7e8756",
+   "kernelKey": "6.1.157-gfee80b7e8756",
+   "prefix": "6.1.157-android14-11-gfee80b7e8756",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0135.json",
+   "name": "6.1.99-android14-11-g0eae2c0c857a",
+   "release": "6.1.99-android14-11-g0eae2c0c857a",
+   "kernelKey": "6.1.99-g0eae2c0c857a",
+   "prefix": "6.1.99-android14-11-g0eae2c0c857a",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  },
+  {
+   "file": "ek-0136.json",
+   "name": "6.6.89-android15-8-g56ef9445c7bd-abogki447244018-4k",
+   "release": "6.6.89-android15-8-g56ef9445c7bd-abogki447244018-4k",
+   "kernelKey": "6.6.89-g56ef9445c7bd",
+   "prefix": "6.6.89-android15-8-g56ef9445c7bd-abogki447244018-4k",
+   "source": "extractkit99491-server",
+   "offsetsOnly": false,
+   "needsCalibration": false
+  }
+ ]
+}

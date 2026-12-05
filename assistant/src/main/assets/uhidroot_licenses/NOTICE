@@ -1,0 +1,16 @@
+UHIDRoot Android boot/OTA preparation layer
+
+Source: aapplle-uhidroot local reference, calib/*.kt, backend/CalibRunner.kt, data/ota/*.kt.
+License: GNU GPL version 2, see LICENSE in this directory. Original source comments retained.
+Adaptation: package namespace, bounded exact kernel reads.
+
+Payload routing:
+- Yunnijian / prague / wacom lineages (5.15 / 6.1 / 6.12 / 6.18): source-built native
+  backend libuhidroot.so, compiled from manager/src/main/jni/uhidroot/exp.c. Non-UDP
+  (socketpair) profile validation applies (spray_len >= input_dev_size, events_off != 0).
+- aapplle 6.6 SM8750 preset library: the unmodified upstream PRECOMPILED UDP tool
+  (assets/uhidroot_bin/aapplle/tool) plus late-load.sh, driven exactly as upstream
+  (CVE99491_SPRAY_UDP=1). UDP profile validation applies (spray_len + 48 >= input_dev_size,
+  events_off = 0). See aapplle/NOTICE for binary provenance and the GPL-2.0 source caveat.
+
+All source paths and SHA-256 values are recorded in the build transaction source-provenance.json.

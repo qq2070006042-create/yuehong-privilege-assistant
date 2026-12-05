@@ -1,0 +1,36 @@
+JANUS-KSU — CVE-2026-99491 on REDMI K90 Max (prague) / REDMI K Pad 2 (yili)
+Copyright 2026 the JANUS-KSU contributors
+
+This product includes software derived from the CVE-2026-98260 Android proof
+of concept published in ChaYeWuu/prague-CVE-2026-98260-OS4.0, copyright 2026
+the Prague-KSU contributors, licensed under the Apache License, Version 2.0.
+That project is itself derived from the CVE-2026-64560 Android proof of concept
+published in NebuSec/CyberMeowfia, copyright 2026 Nebula Security, also under
+the Apache License, Version 2.0.
+The KernelSU symbol patching (SHN_ABS rewriting of undefined symbols before
+finit_module) and the kernel-module loading path follow that project; the
+trigger layer described below was replaced with CVE-2026-99491.
+
+This product also includes software derived from ChaYeWuu/XRING-CVE-2026-99491,
+licensed under the Apache License, Version 2.0. The uhid device-pair
+construction, the wacom_shared dangling-pointer technique, the tracefs kprobe
+method for recovering the KASLR slide, and the kernel symbol table layout were
+adapted from that project.
+
+The upstream vulnerability was originally demonstrated in
+woshigenm/CVE-2026-99491, a reference implementation for Linux 5.15. The
+six-stage chain and the AVC decision point follow its structure; every offset,
+structure layout and symbol address in this repository was re-measured against
+the BTF and symbol table of the target device's stock kernel image.
+
+No firmware image, boot image, raw kernel Image, private key, account token, or
+device-unique secret is included. The bundled kernel modules (kernelsu-prague.ko,
+ksunext-prague.ko, sukisu-prague.ko, 7kimisu-prague.ko, nova-prague.ko) are
+unmodified upstream release builds of their respective projects; only the
+vermagic kernel version string was adjusted to match the target kernel. The
+bundled ksud binaries and manager APKs are unmodified upstream releases as well.
+
+KernelSU is copyright its respective authors and licensed under the Apache
+License, Version 2.0. SukiSU-Ultra, SukiSU-Nova, KernelSU-Next and 7kimisu are
+copyright their respective authors. Miuix and Shizuku are used as unmodified
+Gradle dependencies.

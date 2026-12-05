@@ -1,0 +1,16 @@
+CVE-2026-99491 integrated route provenance
+
+Yunnijian/CVE-2026-99491 @ 96e65d90d01476dd9aa5378ba0d147b5e4523d46
+- tools/W61821_plant.c, W61821_agent.c, W61821_uaf_write.inc, W61821_ksu_syms.h
+- tools/w61258/W61258_plant.c, W61258_agent.c, W61258_uaf_write.inc, W61258_ksu_syms.h
+- GPL-2.0-only. Two manager_pkg functions carry a dated local change to preserve the selected full package identifier.
+
+ChaYeWuu/prague-CVE-2026-99491 @ 860d667c0f49900445bd3efda60df5860315f4c0
+- src/exploit-prague-99491.c, src/ksu_symbols.inc and the manager-variant ksud/KO assets
+- Apache-2.0. Source and assets are otherwise retained unmodified.
+
+ aapplle/uhidroot @ 9b09db09c9f86cae958ff430b54eed45a62e9971
+- app/src/main/assets/profiles/*.json, excluding index.json at runtime
+- GPL-2.0. The index is retained as upstream data; it is not interpreted as a kernel profile.
+
+The three source snapshots were already present in the local reference bundle at integration time. Transaction source-provenance.json records individual input and output SHA-256 values. No device execution was performed as part of source integration.

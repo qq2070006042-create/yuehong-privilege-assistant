@@ -1,0 +1,47 @@
+ExtractKit-99491 → UHIDRoot 接入出处与许可说明（NOTICE）
+=========================================================
+
+上游仓库：https://github.com/Subtle-profound/ExtractKit-99491
+本地快照：ExtractKit-99491-main.zip
+ZIP SHA-256：A61342D5379463DDC2D293CB541CC2F47E11120D7746568D91B91F9AE2E464AD
+版本：9.457 / versionCode 646
+许可：GNU GPL version 2（见同目录 LICENSE）。
+
+本仓库整体 GPL-2.0 的缘由（上游 NOTICE 原文保留在参考区
+third_party/extractkit99491/NOTICE）：payload/wacom-src/exp.c 与随包
+ek-w1-uid0-6.6 二进制衍生自 woshigenm/CVE-2026-99491-FANXIAOCHAO
+（GPL-2.0-only）。
+
+本次接入到 libuhidroot.so（GPL ELF）的部分
+------------------------------------------
+1) ghost6.1 分支：manager/src/main/jni/uhidroot/upstream/extractkit99491/ghost61/
+   {main,cred,kaslr,race,rw,util,map}.c + ghost.h + map_6.1.h + calib.json。
+   源字节不改，main 改名 uhidroot_ghost61_main 编入；entry.c 显式子命令
+   `ghost61`，自动分派仅命中已标定 build（6.1.128-g8a4968670f1c）。
+   map_6.1.h 自带 16 条档案，其中 14 条未标定，上游语义保留：拒跑 exit 2。
+2) ko_patch 子命令：upstream/extractkit99491/kopatch/ko_patch.c（自包含，
+   入口 ko_patch_cli）。供 .ko 形态 KernelSU 安装按需调用；MISSING>0 硬失败。
+   ko_patch 编入 GPL 的 libuhidroot.so，不混入 MIT 的 libcve98260.so。
+3) wacom 档案数据：assistant/src/main/assets/uhidroot_profiles/wacom/（8 条 JSON）
+   + uhidroot_kosyms/（ko-syms 9 + wacom.profile）。作为兜底数据导入；
+   6.12.58-gdf8d34cadbf7 仍由 Yunnijian W61258 专用路线优先。
+4) self-only stage 脚本：assistant/src/main/assets/uhidroot_stage/ksu_stage.sh
+   （42,183 B，上游 self-only 版，cross=0，不写 /data/adb）。GPL 脚本以独立
+   资产分发，运行时由宿主部署；ksud 路径参数化＝所选管理器包内原始路径。
+   该脚本同时被 GhostKey ekcore 链复用（见 GhostKey 侧许可说明）。
+
+源码缺口声明（待真机/后续补齐）
+--------------------------------
+- 上游 wacom-src 的 C 分支（exp.c/ksu_boot.c/ko_patch.c 三文件版）缺
+  ksu_boot.h/parked.h/profile.h 等头文件，无法独立编译；本轮**保留本地
+  exp.c**（同谱系三模式引擎，已验证 pyb110 real_cred）只消费 wacom 档案数据，
+  上游 wacom C 分支与 tracefs 自动选择**延后**（见事务目录 s0/FINDINGS.md）。
+- 上游预编译载荷（ek-w1-uid0-6.6 等）、honor/perfprobe（仅预编译无源）一律不随包。
+- 固件索引 fw_links.tsv/iknow.tsv 默认不接（D4）。
+
+组合发行义务
+------------
+libuhidroot.so 为 GPL-2.0 组合作品（aapplle 预编译 tool + Yunnijian/prague/
+本地 exp.c + 本次 ghost61/ko_patch）。其完整对应源码随开源发布包交付；
+GPL 义务按 aapplle 先例单独记录，不笼统并入根目录 MPL-2.0。
+KernelSU/Shizuku 仅作为运行环境被调用，不随本仓库分发其源码或二进制。

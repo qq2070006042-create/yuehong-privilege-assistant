@@ -1,0 +1,44 @@
+GhostKey · ExtractKit 第二实现（ekcore）与档案数据出处
+=====================================================
+
+本目录随 APK 分发（运行时路径 ghostkey/licenses/），说明 GhostKey 侧
+新接入的 CVE-2026-98260 第二实现与内核档案数据的许可与出处。
+
+一、ekcore 引擎（MIT）
+----------------------
+上游：https://github.com/Subtle-profound/ExtractKit
+快照：ExtractKit-main.zip
+SHA-256：51F23522D487521A336BCE610121BE89D889000302BCD87BD82A132D468A1D0C
+版本：9.26 / 214（CHANGELOG 到 9.61）
+许可：MIT（见 ExtractKit-MIT.txt）。
+
+编入 libcve98260.so（MIT ELF）的源码：
+  third_party/ghostkey/app/src/main/cpp/ekcore/
+    cve-2026-98260-uid0.c（main 改名 ekcore_main）、cve-2026-98937-calib.c
+    （main 改名 calib98937_main，calibrate-c 子命令，仅标定不提权）、
+    runtime_cfg.h、device_config.h、trace_layout.h（字节不改）。
+  ksu_stage.h 替换为 fail-closed stub（自写，MIT）：生产交接脚本是
+    ExtractKit-99491 的 self-only stage 资产（GPL-2.0），运行时由宿主部署，
+    以独立资产分发，不链接进本 MIT 可执行体。
+
+二、内核档案数据（kernel_profiles_ek，136 条 JSON）
+---------------------------------------------------
+两份独立上游，许可分开记录，不混标：
+  1) extractkit-builtin（75 条）：来自 ExtractKit（MIT）ConfigGen.BUILTIN_PROFILES。
+     MIT 数据，随本 MIT 模块分发。
+  2) extractkit99491-server（61 条）：来自 ExtractKit-99491（GPL-2.0 仓库）
+     ServerProfiles.list。**仅转数据资产（JSON）**，GPL Kotlin 代码不进入
+     本 MIT 模块；数据出处与 GPL 仓库归属在此声明。完整 GPL 文本见
+     assistant 资产 uhidroot_licenses/extractkit99491/LICENSE。
+
+每条 JSON 的 source 字段标明出处；index.json 的 sources 记录两仓库 URL/许可。
+其中 15 条 offsets-only（缺 text 符号）标 needsCalibration，目录匹配跳过，
+不可直接下发，仅作后续补标定底料。98260 域内 13 conf + 75 + 61 零精确重复。
+
+三、不引入的部分
+----------------
+上游预编译载荷、honor/perfprobe（仅预编译无源）、Glass* UI、donate 二维码、
+ExtractUserService/IExtractService.aidl（对外授权入口）、固件索引一律不引入。
+ksud 只来自所选 root 管理器；APK 不内置 ksud；仅内置 Stellar 无线调试自激活。
+
+KernelSU/Shizuku 仅作为运行环境被调用，不随本仓库分发其源码或二进制。
