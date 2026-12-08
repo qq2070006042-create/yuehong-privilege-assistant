@@ -1010,7 +1010,7 @@ int ko_patch_cli(int argc, char **argv)
     int werr = 0;
 
     if (argc != 6) {
-        fprintf(stderr, "usage: %s <in.ko> <out.ko> <syms.txt> <slide_hex> "
+        UHIDROOT_LOG_ERR( "usage: %s <in.ko> <out.ko> <syms.txt> <slide_hex> "
                 "<kernel_release>\n", argv[0]);
         return 2;
     }

@@ -62,9 +62,15 @@ target_compile_options(uhidroot PRIVATE
 target_link_options(uhidroot PRIVATE -Wl,-z,max-page-size=16384)
 target_link_libraries(uhidroot log dl)
 
+# Release builds compile out human-readable progress/help output only.
+# Debug builds keep the original printf/fprintf/perror behavior.
+target_compile_options(uhidroot PRIVATE
+        -include "${CMAKE_CURRENT_SOURCE_DIR}/uhidroot_log.h")
+
 if (NOT CMAKE_BUILD_TYPE STREQUAL "Debug")
+    target_compile_definitions(uhidroot PRIVATE UHIDROOT_RELEASE=1)
     add_custom_command(TARGET uhidroot POST_BUILD
-            COMMAND ${CMAKE_STRIP} --remove-section=.comment
+            COMMAND ${CMAKE_STRIP} --strip-all
             "${CMAKE_LIBRARY_OUTPUT_DIRECTORY}/libuhidroot.so")
 endif ()
 

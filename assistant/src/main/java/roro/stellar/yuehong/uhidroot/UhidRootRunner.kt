@@ -2,16 +2,22 @@ package roro.stellar.yuehong.uhidroot
 
 import android.content.Context
 import android.os.Build
+import org.json.JSONObject
 import roro.stellar.Stellar
+import java.io.ByteArrayOutputStream
 import java.io.File
 import java.nio.charset.StandardCharsets
+import java.security.MessageDigest
 import java.util.concurrent.CancellationException
 import java.util.concurrent.atomic.AtomicBoolean
 import java.util.concurrent.atomic.AtomicReference
+import javax.crypto.Cipher
+import javax.crypto.spec.GCMParameterSpec
+import javax.crypto.spec.SecretKeySpec
 
 /** Runs the single source-built UHIDRoot executable through Stellar's shell. */
 object UhidRootRunner {
-    const val NATIVE_BINARY_NAME = "libuhidroot.so"
+    private const val PAYLOAD_MANIFEST = "uhidroot_enc/manifest.json"
 
     private const val REMOTE_ROOT = "/data/local/tmp/uhidroot"
 
@@ -54,6 +60,63 @@ object UhidRootRunner {
         val handoffVerified: Boolean,
     )
 
+    private fun loadEncryptedPayload(context: Context): ByteArray {
+        val manifest = JSONObject(
+            context.assets.open(PAYLOAD_MANIFEST).use { it.readBytes() }.toString(StandardCharsets.UTF_8),
+        )
+        require(manifest.optString("scheme") == "aes-256-gcm-xor-key-shards-v1") {
+            "unsupported UHIDRoot payload scheme"
+        }
+        val keyShards = manifest.getJSONArray("key_shards")
+        require(keyShards.length() >= 2) { "UHIDRoot key must be split into multiple shards" }
+        val key = ByteArray(32)
+        for (i in 0 until keyShards.length()) {
+            val shard = context.assets.open(keyShards.getString(i)).use { it.readBytes() }
+            require(shard.size == key.size) { "invalid UHIDRoot key shard size" }
+            for (j in key.indices) {
+                key[j] = (key[j].toInt() xor shard[j].toInt()).toByte()
+            }
+            shard.fill(0)
+        }
+
+        val parts = manifest.getJSONArray("payload_parts")
+        require(parts.length() >= 2) { "UHIDRoot payload must be split into multiple files" }
+        val stream = ByteArrayOutputStream()
+        for (i in 0 until parts.length()) {
+            context.assets.open(parts.getString(i)).use { stream.write(it.readBytes()) }
+        }
+        val blob = stream.toByteArray()
+        val ivBytes = manifest.optInt("iv_bytes", 12)
+        require(ivBytes == 12 && blob.size > ivBytes + 16) { "invalid UHIDRoot sealed payload" }
+        val iv = blob.copyOfRange(0, ivBytes)
+        val sealed = blob.copyOfRange(ivBytes, blob.size)
+        val cipher = Cipher.getInstance("AES/GCM/NoPadding")
+        cipher.init(Cipher.DECRYPT_MODE, SecretKeySpec(key, "AES"), GCMParameterSpec(128, iv))
+        val plain = cipher.doFinal(sealed)
+        key.fill(0)
+
+        val expected = manifest.optString("plaintext_sha256", "")
+        if (expected.isNotEmpty()) {
+            val digest = MessageDigest.getInstance("SHA-256").digest(plain)
+            val actual = buildString(digest.size * 2) {
+                for (b in digest) {
+                    val v = b.toInt() and 0xff
+                    append("0123456789abcdef"[v ushr 4])
+                    append("0123456789abcdef"[v and 0x0f])
+                }
+            }
+            require(actual == expected) { "UHIDRoot payload digest mismatch" }
+        }
+        require(
+            plain.size >= 4 &&
+                plain[0] == 0x7f.toByte() &&
+                plain[1] == 'E'.code.toByte() &&
+                plain[2] == 'L'.code.toByte() &&
+                plain[3] == 'F'.code.toByte(),
+        ) { "decrypted UHIDRoot payload is not an ELF executable" }
+        return plain
+    }
+
     @Suppress("DEPRECATION")
     fun run(
         context: Context,
@@ -83,8 +146,6 @@ object UhidRootRunner {
         if (upstreamTool) {
             return runAapplleTool(context, profileText, managerPackage, onOutput, runControl)
         }
-        val binary = File(context.applicationInfo.nativeLibraryDir, NATIVE_BINARY_NAME)
-        require(binary.isFile) { "$NATIVE_BINARY_NAME is missing from nativeLibraryDir" }
         val remoteDir = REMOTE_ROOT
         val remoteBinary = "$remoteDir/uhidroot"
         val remoteProfile = "$remoteDir/profile.json"
@@ -95,7 +156,9 @@ object UhidRootRunner {
                 strategy == UhidRootStrategy.PRAGUE_K90_MAX_KPAD2
             ) "$remoteDir/ksu_stage.sh" else null
 
+        val binary = File.createTempFile("uhidroot-", ".bin", context.cacheDir)
         try {
+            binary.writeBytes(loadEncryptedPayload(context))
             val prepared = runRemote(
                 buildString {
                     append("mkdir -p ").append(quote(remoteDir)).append(" && rm -f ")
@@ -154,6 +217,7 @@ object UhidRootRunner {
             )
             return Result(execution.exitCode, execution.output, moduleLine, verified)
         } finally {
+            runCatching { binary.delete() }
             runCatching {
                 runRemote(
                     buildString {

@@ -74,32 +74,32 @@ int main(int argc, char **argv) {
         return ko_patch_cli(argc - 1, argv + 1);
 
     if (uname(&kernel) != 0) {
-        perror("UHIDRoot: uname");
+        UHIDROOT_PERROR("UHIDRoot: uname");
         return 125;
     }
     (void)__system_property_get("ro.product.device", device);
 
     if (release_in(kernel.release, w61821_releases,
                    sizeof(w61821_releases) / sizeof(w61821_releases[0]))) {
-        fprintf(stderr, "[UHIDRoot] kernel match=%s strategy=yunnijian-61821\n", kernel.release);
+        UHIDROOT_LOG_ERR( "[UHIDRoot] kernel match=%s strategy=yunnijian-61821\n", kernel.release);
         return uhidroot_yunnijian_61821_main(2, yunnijian_argv);
     }
     if (strcmp(kernel.release, w61258_release) == 0) {
-        fprintf(stderr, "[UHIDRoot] kernel match=%s strategy=yunnijian-61258\n", kernel.release);
+        UHIDROOT_LOG_ERR( "[UHIDRoot] kernel match=%s strategy=yunnijian-61258\n", kernel.release);
         return uhidroot_yunnijian_61258_main(2, yunnijian_argv);
     }
     if (strcmp(kernel.release, prague_release) == 0 && is_prague_device(device)) {
-        fprintf(stderr, "[UHIDRoot] kernel/device match=%s/%s strategy=prague\n",
+        UHIDROOT_LOG_ERR( "[UHIDRoot] kernel/device match=%s/%s strategy=prague\n",
                 kernel.release, device);
         return uhidroot_prague_main(1, prague_argv);
     }
     if (release_prefix(kernel.release, ghost61_release)) {
-        fprintf(stderr, "[UHIDRoot] kernel match=%s strategy=extractkit-ghost61\n",
+        UHIDROOT_LOG_ERR( "[UHIDRoot] kernel match=%s strategy=extractkit-ghost61\n",
                 kernel.release);
         return uhidroot_ghost61_main(1, ghost61_argv);
     }
 
-    fprintf(stderr, "[UHIDRoot] kernel match=%s device=%s strategy=profiled-realcred\n",
+    UHIDROOT_LOG_ERR( "[UHIDRoot] kernel match=%s device=%s strategy=profiled-realcred\n",
             kernel.release, device[0] ? device : "unknown");
     return uhidroot_realcred_main(argc, argv);
 }

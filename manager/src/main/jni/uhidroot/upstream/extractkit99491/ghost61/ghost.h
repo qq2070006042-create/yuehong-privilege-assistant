@@ -72,8 +72,13 @@ extern ghost_ctx g;
 /* ---- log ---- */
 void g_log(const char *fmt, ...);
 void g_dbg(const char *fmt, ...);
+#ifdef UHIDROOT_RELEASE
+#define LOG(...) ((void)0)
+#define DBG(...) ((void)0)
+#else
 #define LOG(...) g_log(__VA_ARGS__)
 #define DBG(...) do { if (g.verbose) g_dbg(__VA_ARGS__); } while (0)
+#endif
 
 /* ---- util ---- */
 int  g_read_file(const char *p, char *buf, size_t n);
