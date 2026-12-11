@@ -1,0 +1,68 @@
+name: Build dfroot LKMs (Yuehong VR)
+
+on:
+  push:
+    branches: [codex/dfroot-ko-build]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: dfroot-ko-build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-lkms:
+    name: LKMs / ${{ matrix.kmi }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        kmi:
+          - android12-5.10
+          - android13-5.10
+          - android13-5.15
+          - android14-5.15
+          - android14-6.1
+          - android15-6.6
+          - android16-6.12
+          - android17-6.18
+    container:
+      image: ghcr.io/ylarod/ddk-min:${{ matrix.kmi }}-20260828
+      options: --privileged
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Build dfroot.ko
+        run: |
+          cd lkm
+          # Same recipe as upstream DirtyFrag 1.19 build.yml: the DDK image
+          # exports KDIR/OBJCOPY; lkm/Makefile owns the single section diet
+          # (keeps .note.gnu.build-id, required on Galaxy A34 / 6.6.92).
+          make -j$(nproc)
+          mkdir -p "$GITHUB_WORKSPACE/out"
+          cp dfroot.ko "$GITHUB_WORKSPACE/out/dfroot-${{ matrix.kmi }}.ko"
+          make clean
+
+      - name: Verify VR config slot
+        run: |
+          # Yuehong VR invariant: df_vr_cfg[3] = { 0xDFC0FF16DFC0FF16, 0, 0 }
+          # must appear in .data as magic bytes followed by 16 zero bytes.
+          hex=$(od -An -v -tx1 "$GITHUB_WORKSPACE/out/dfroot-${{ matrix.kmi }}.ko" | tr -d ' \n')
+          case "$hex" in
+            *16ffc0df16ffc0df00000000000000000000000000000000*)
+              echo "VR slot present: magic + cfg[1]=0 + cfg[2]=0";;
+            *)
+              echo "::error::VR slot missing or cfg not zeroed in dfroot-${{ matrix.kmi }}.ko"
+              exit 1;;
+          esac
+          ls -l "$GITHUB_WORKSPACE/out/"
+
+      - name: Upload dfroot.ko
+        uses: actions/upload-artifact@v7
+        with:
+          name: df-lkm-${{ matrix.kmi }}
+          path: out/dfroot-${{ matrix.kmi }}.ko
+          retention-days: 7
+          if-no-files-found: error
