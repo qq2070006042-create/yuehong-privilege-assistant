@@ -8,6 +8,22 @@
 
 每次同步后应同时更新来源提交与 `SOURCE_MANIFEST.json`，复核 `EXPORT_PATCHES.md` 中的导出边界，并确认新增文件仍位于 `chains/`、`payloads/`、`bridge/`、`tests/` 或许可证/文档目录。当前发布版本为 `v1.7.7`（来源提交 `f7b413bc4141e09e24b55289045976563b51107d`）。
 
+## 主要上游项目
+
+- [Stellar](https://github.com/roro2239/Stellar) 与 [Stellar-API](https://github.com/roro2239/Stellar-API)：管理器、服务、API 与无线调试框架。
+- [GhostLock / LSPrivilege](https://github.com/LSPosed/LSPrivilege)：当前 GhostLock 上游；历史地址为 [GhostLock-App](https://github.com/YuKongA/ghostlock-app)。
+- [GhostKey](https://github.com/Again1996-bit/CVE-2026-98260-GhostKey)：GhostKey Native、profile、boot/OTA 解析与执行组件。
+- [TimerRoot](https://github.com/173808933/TimerRoot)：TimerRoot 独立 Native 利用链与内核档案来源。
+- [Shark-Moto](https://github.com/CYB3R0ID694/Shark-Moto)：Shark-Moto 后端利用链来源。
+- [DirtyFrag VR](https://github.com/DONGDERS/DirtyFalg-vr)：DirtyFrag VR 及探针处理上游；其代码来源追溯至 [mitschud/DirtyFrag](https://github.com/mitschud/DirtyFrag)，并基于 [DFRoot](https://github.com/diabl0w/DFRoot) 引擎。
+- [KSuRoot](https://github.com/hmascs/KSuRoot/)：APK 内置载荷来源。
+- [Shizuku](https://github.com/RikkaApps/Shizuku)：Stellar 兼容层中的原始 AIDL/组件来源。
+- [ExtractKit](https://github.com/Subtle-profound/ExtractKit)：CVE-2026-98260 第二实现，MIT 部分分域进入 GhostKey。
+- [ExtractKit-99491](https://github.com/Subtle-profound/ExtractKit-99491)：GPL-2.0 部分分域进入 UHIDRoot。
+- UHIDRoot 路线来源：[Yunnijian/CVE-2026-99491](https://github.com/Yunnijian/CVE-2026-99491)、[ChaYeWuu/prague-CVE-2026-99491](https://github.com/ChaYeWuu/prague-CVE-2026-99491)、[aapplle/uhidroot](https://github.com/aapplle/uhidroot) 与 [Gitee CVE-2026-99491](https://gitee.com/xiaowan12/cve-2026-99491-kernel-elevate)。
+
+第三方来源、改动范围和许可证边界见 `NOTICE.md`、`LICENSE_REVIEW.md`、`LICENSES/` 与各 `UPSTREAM_*.md` 文件。
+
 ## 链路组成
 
 - `chains/ghostlock/`：GhostLock Native 核心、profile 数据与解析/执行后端。
