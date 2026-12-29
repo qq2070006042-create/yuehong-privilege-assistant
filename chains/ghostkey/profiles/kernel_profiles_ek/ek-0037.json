@@ -1,0 +1,61 @@
+{
+ "name": "AMG-AN00 / 6.1.99-android14",
+ "prefix": "6.1.99-android14-11-g5859fbdbad8c",
+ "release": "6.1.99-android14-11-g5859fbdbad8c",
+ "symbols": {
+  "do_timer_create": "0xffffffc00838972c",
+  "selinux_state": "0xffffffc00a6d89d0",
+  "panic_on_warn": "0x0",
+  "root_user": "0xffffffc00a0b01d8",
+  "init_user_ns": "0xffffffc00a0aff48",
+  "init_ucounts": "0xffffffc00a0b1a68",
+  "init_groups": "0xffffffc00a0b14f8"
+ },
+ "offsets": {
+  "itimerSize": 264,
+  "itimerNode": 120,
+  "itimerHead": 152,
+  "itimerElist": 168,
+  "itimerFiring": 184,
+  "itimerHandling": 192,
+  "taskCred": 2104,
+  "taskComm": 2120,
+  "credSize": 176,
+  "credUid": 4,
+  "credSecurity": 120,
+  "credUser": 128,
+  "credUserNs": 136,
+  "credUcounts": 144,
+  "credGroups": 152
+ },
+ "measured": {
+  "evCacheAlloc": 269,
+  "evCacheFree": 272,
+  "evPageFree": 273,
+  "evPageAlloc": 275,
+  "evPcpuDrain": 277,
+  "timerSiteOffset": 148,
+  "credSiteLow21": 1049572,
+  "credReq": 176,
+  "credAlloc": 192,
+  "taskAllocLow21": 519156,
+  "taskAllocBytes": 4800,
+  "objectsPerSlab": 31,
+  "paddingSlabs": 150,
+  "ntimers": 4096,
+  "victimIdx": 2048,
+  "lockers": 3,
+  "vmaCount": 50000,
+  "selinuxBlobOff": 8,
+  "selinuxSidKernel": 1
+ },
+ "timerLink": "0x0",
+ "credLink": "0x0",
+ "models": [
+  "AMG-AN00"
+ ],
+ "source": "extractkit-builtin",
+ "offsetsOnly": false,
+ "needsCalibration": false,
+ "missingAnchors": []
+}

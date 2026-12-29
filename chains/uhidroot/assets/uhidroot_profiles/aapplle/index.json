@@ -1,0 +1,240 @@
+{
+  "schema": 1,
+  "note": "内置标定档：key = 完整 uname -r（build 身份）",
+  "profiles": [
+    {
+      "release": "6.12.23-android16-5-g13404bb4d51d-ab14275538-4k",
+      "file": "profiles/g13404bb4d51d.json",
+      "kernel_key": "g13404bb4d51d",
+      "source": "RMX5200_16.0.0.295(CN01)"
+    },
+    {
+      "release": "6.12.23-android16-5-g188c695beb6d-ab14367805-4k",
+      "file": "profiles/g188c695beb6d.json",
+      "kernel_key": "g188c695beb6d",
+      "source": "PLK110_16.0.5.702(CN01)"
+    },
+    {
+      "release": "6.12.23-android16-5-ga8f88ad96df3-ab13929693-4k",
+      "file": "profiles/ga8f88ad96df3.json",
+      "kernel_key": "ga8f88ad96df3",
+      "source": "RMX5200_16.0.0.294(CN01)"
+    },
+    {
+      "release": "6.12.23-android16-5-gb2a876903b49-ab14541642-4k",
+      "file": "profiles/gb2a876903b49.json",
+      "kernel_key": "gb2a876903b49",
+      "source": "RMX5200_16.0.7.205(CN01)"
+    },
+    {
+      "release": "6.12.38-android16-5-g844001fb8721-ab14552068-4k",
+      "file": "profiles/g844001fb8721.json",
+      "kernel_key": "g844001fb8721",
+      "source": "PLP120_16.0.7.203(CN01)"
+    },
+    {
+      "release": "6.12.38-android16-5-gbe6292a1543d-ab14525421-4k",
+      "file": "profiles/gbe6292a1543d.json",
+      "kernel_key": "gbe6292a1543d",
+      "source": "PLZ110_16.0.5.703(CN01)"
+    },
+    {
+      "release": "6.12.58-android16-6-g376529f3e739-ab15072794-4k",
+      "file": "profiles/g376529f3e739.json",
+      "kernel_key": "g376529f3e739",
+      "source": "OPD2513_16.0.7.220(CN01)"
+    },
+    {
+      "release": "6.12.58-android16-6-g7704a1ae279b-ab15213644-4k",
+      "file": "profiles/g7704a1ae279b.json",
+      "kernel_key": "g7704a1ae279b",
+      "source": "OPD2513_16.0.8.301(CN01)"
+    },
+    {
+      "release": "6.12.69-android16-6-g242e1a07f878-ab15865446-4k",
+      "file": "profiles/g242e1a07f878.json",
+      "kernel_key": "g242e1a07f878",
+      "source": "PMA120_17.0.0.105(CN01)"
+    },
+    {
+      "release": "6.12.69-android16-6-g5fd39602326e-ab16372235-4k",
+      "file": "profiles/g5fd39602326e.json",
+      "kernel_key": "g5fd39602326e",
+      "source": "PLP110_17.0.1.201(CN01)"
+    },
+    {
+      "release": "6.18.21-android17-5-g7fcbffcad3e1-ab16353812-4k",
+      "file": "profiles/g7fcbffcad3e1.json",
+      "kernel_key": "g7fcbffcad3e1",
+      "source": "PYB110_17.0.1.201(CN01)"
+    },
+    {
+      "release": "6.18.21-android17-5-gf957accaf563-ab15926176-4k",
+      "file": "profiles/gf957accaf563.json",
+      "kernel_key": "gf957accaf563",
+      "source": "PYB110_17.0.0.157(CN01)"
+    },
+    {
+      "release": "6.6.118-android15-8-g2e6b9c3812c5-ab15114928-4k",
+      "file": "profiles/g2e6b9c3812c5.json",
+      "kernel_key": "g2e6b9c3812c5",
+      "source": "PKH110_16.0.10.501(CN01)"
+    },
+    {
+      "release": "6.6.118-android15-8-g93e223c276e7-abogki500782043-4k",
+      "file": "profiles/g93e223c276e7.json",
+      "kernel_key": "g93e223c276e7",
+      "source": "PJZ110_16.0.10.501(CN01)"
+    },
+    {
+      "release": "6.6.118-android15-8-g9bc34d5b0c79-abogki537459655-4k",
+      "file": "profiles/g9bc34d5b0c79.json",
+      "kernel_key": "g9bc34d5b0c79",
+      "source": "PJZ110_17.0.0.103(CN01)"
+    },
+    {
+      "release": "6.6.118-android15-8-gb1422e39c313-abogki552867473-4k",
+      "file": "profiles/gb1422e39c313.json",
+      "kernel_key": "gb1422e39c313",
+      "source": "PJZ110_17.0.1.202(CN01)"
+    },
+    {
+      "release": "6.6.118-android15-8-gc4127a25dcf3-ab15863337-4k",
+      "file": "profiles/gc4127a25dcf3.json",
+      "kernel_key": "gc4127a25dcf3",
+      "source": "PKH110_17.0.1.200(CN01)"
+    },
+    {
+      "release": "6.6.30-android15-8-g013ec21bba94-abogki383916444-4k",
+      "file": "profiles/g013ec21bba94.json",
+      "kernel_key": "g013ec21bba94",
+      "source": "PJZ110_15.0.0.502(CN01)"
+    },
+    {
+      "release": "6.6.30-android15-8-g0261dbe3cf7e-ab12786384-4k",
+      "file": "profiles/g0261dbe3cf7e.json",
+      "kernel_key": "g0261dbe3cf7e",
+      "source": "OPD2413_15.0.1.401(CN01)"
+    },
+    {
+      "release": "6.6.30-android15-8-g03734e3049cb-ab12479134-4k",
+      "file": "profiles/g03734e3049cb.json",
+      "kernel_key": "g03734e3049cb",
+      "source": "PJZ110_15.0.0.301(CN01)"
+    },
+    {
+      "release": "6.6.30-android15-8-g06c41a4a6e98-abogki395793266-4k",
+      "file": "profiles/g06c41a4a6e98.json",
+      "kernel_key": "g06c41a4a6e98",
+      "source": "PKX110_15.0.2.107(CN01)"
+    },
+    {
+      "release": "6.6.30-android15-8-gb5f0c188ea2a-ab12656338-4k",
+      "file": "profiles/gb5f0c188ea2a.json",
+      "kernel_key": "gb5f0c188ea2a",
+      "source": "PJZ110_15.0.0.401(CN01)"
+    },
+    {
+      "release": "6.6.30-android15-8-gc6f5283046c6-ab12364222-4k",
+      "file": "profiles/gc6f5283046c6.json",
+      "kernel_key": "gc6f5283046c6",
+      "source": "PJZ110_15.0.0.204(CN01)"
+    },
+    {
+      "release": "6.6.57-android15-8-g302cb15749a8-ab13157299-4k",
+      "file": "profiles/g302cb15749a8.json",
+      "kernel_key": "g302cb15749a8",
+      "source": "OPD2413_15.0.1.600(CN01)"
+    },
+    {
+      "release": "6.6.57-android15-8-g7b1f455c7143-ab13591283-4k",
+      "file": "profiles/g7b1f455c7143.json",
+      "kernel_key": "g7b1f455c7143",
+      "source": "OPD2409_15.0.1.801(CN01)"
+    },
+    {
+      "release": "6.6.66-android15-8-g174d20254551-abogki436492307-4k",
+      "file": "profiles/g174d20254551.json",
+      "kernel_key": "g174d20254551",
+      "source": "PKX110_15.0.2.601(CN01)"
+    },
+    {
+      "release": "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k",
+      "file": "profiles/g29d86c5fc9dd.json",
+      "kernel_key": "g29d86c5fc9dd",
+      "source": "PJZ110_15.0.0.861(CN01)"
+    },
+    {
+      "release": "6.6.66-android15-8-g4dc61d72e02f-abogki415959920-4k",
+      "file": "profiles/g4dc61d72e02f.json",
+      "kernel_key": "g4dc61d72e02f",
+      "source": "PJZ110_15.0.0.851(CN01)"
+    },
+    {
+      "release": "6.6.66-android15-8-gba3bcfd39307-abogki413159095-4k",
+      "file": "profiles/gba3bcfd39307.json",
+      "kernel_key": "gba3bcfd39307",
+      "source": "PKX110_15.0.2.201(CN01)"
+    },
+    {
+      "release": "6.6.66-android15-8-gd43086512890-abogki423825152-4k",
+      "file": "profiles/gd43086512890.json",
+      "kernel_key": "gd43086512890",
+      "source": "PKJ110_15.0.1.622(CN01)"
+    },
+    {
+      "release": "6.6.89-android15-8-g096cdb6ecefc-ab14358676-4k",
+      "file": "profiles/g096cdb6ecefc.json",
+      "kernel_key": "g096cdb6ecefc",
+      "source": "OPD2409_16.0.3.501(CN01)"
+    },
+    {
+      "release": "6.6.89-android15-8-g5a0ffb447c1d-ab13771415-4k",
+      "file": "profiles/g5a0ffb447c1d.json",
+      "kernel_key": "g5a0ffb447c1d",
+      "source": "OPD2409_16.0.1.301(CN01)"
+    },
+    {
+      "release": "6.6.89-android15-8-g7e1f3c083cc6-abogki467167594-4k",
+      "file": "profiles/g7e1f3c083cc6.json",
+      "kernel_key": "g7e1f3c083cc6",
+      "source": "PJZ110_16.0.8.301(CN01)"
+    },
+    {
+      "release": "6.6.89-android15-8-g97a9aaefab9a-ab14519050-4k",
+      "file": "profiles/g97a9aaefab9a.json",
+      "kernel_key": "g97a9aaefab9a",
+      "source": "OPD2409_16.0.5.700(CN01)"
+    },
+    {
+      "release": "6.6.89-android15-8-gf4dc45704e54-abogki446052083-4k",
+      "file": "profiles/gf4dc45704e54.json",
+      "kernel_key": "gf4dc45704e54",
+      "source": "PJZ110_16.0.3.502(CN01)"
+    },
+    {
+      "release": "6.6.118-android15-8-gcfe96e1b603c-ab16683816-4k",
+      "file": "profiles/gcfe96e1b603c.json",
+      "kernel_key": "gcfe96e1b603c",
+      "source": "PKH110_17.0.2.300(CN01)"
+    },
+    {
+      "release": "6.6.118-android15-8-ge10635625ae9-abogki577807702-4k",
+      "file": "profiles/ge10635625ae9.json",
+      "kernel_key": "ge10635625ae9",
+      "source": "PKX110_17.0.2.300(CN01)"
+    },
+    {
+      "release": "6.12.69-android16-6-gb1d12d482d76-ab16966461-4k",
+      "file": "profiles/gb1d12d482d76.json",
+      "kernel_key": "gb1d12d482d76",
+      "source": "OPD2511_17.0.2.300(CN01)"
+    },
+    {
+      "release": "6.18.21-android17-5-g5489049a8442-ab16881216-4k",
+      "file": "profiles/g5489049a8442.json",
+      "kernel_key": "g5489049a8442",
+      "source": "PYB110_17.0.2.301(CN01)"
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "devices": [
+    {
+      "brand": "vivo",
+      "model": "S15 Pro",
+      "versions": [
+        {
+          "android": "PD2207_A_14.2.11.9.W10",
+          "kernel": "5.10.246-android12-9-gd5faf9da6030-dirty"
+        }
+      ]
+    },
+    {
+      "brand": "vivo",
+      "model": "Y77",
+      "versions": [
+        {
+          "android": "PD2219_A_13.1.16.7.W10",
+          "kernel": "5.10.246-android12-9-gf4d996ab8924-dirty"
+        }
+      ]
+    },
+    {
+      "brand": "vivo",
+      "model": "Pad2",
+      "versions": [
+        {
+          "android": "DPD2221_A_15.2.15.1.W10",
+          "kernel": "5.10.246-android12-9-g11655343c38d-dirty"
+        }
+      ]
+    },
+    {
+      "brand": "vivo",
+      "model": "X90 Pro+",
+      "versions": [
+        {
+          "android": "PD2227_A_16.3.14.0.W10",
+          "kernel": "5.15.197-g346b1c36bd5c-dirty"
+        }
+      ]
+    },
+    {
+      "brand": "vivo",
+      "model": "X90",
+      "versions": [
+        {
+          "android": "PD2241_A_16.3.15.6.W10",
+          "kernel": "5.15.197-android13-8-ga2b1d577c179-dirty"
+        },
+        {
+          "android": "PD2241_A_16.3.14.1.W10",
+          "kernel": "5.15.197-android13-8-g67abcf699b4c-dirty"
+        }
+      ]
+    },
+    {
+      "brand": "iQOO",
+      "model": "11",
+      "versions": [
+        {
+          "android": "PD2243_A_16.3.13.10.W10",
+          "kernel": "5.15.197-ge0d433900846-dirty"
+        },
+        {
+          "android": "PD2243_A_16.3.13.6.W10",
+          "kernel": "5.15.197-g57dc069d9709-dirty"
+        }
+      ]
+    },
+    {
+      "brand": "iQOO",
+      "model": "11 Pro",
+      "versions": [
+        {
+          "android": "PD2254_A_16.3.12.14.W10",
+          "kernel": "5.15.197-g2a1abbbbf570-dirty"
+        },
+        {
+          "android": "PD2254_A_16.3.12.7.W10",
+          "kernel": "5.15.197-g5446bd9c6649-dirty"
+        }
+      ]
+    },
+    {
+      "brand": "iQOO",
+      "model": "Neo8",
+      "versions": [
+        {
+          "android": "PD2301_A_16.3.17.3.W10",
+          "kernel": "5.10.246-gki-g330ba0707d1c"
+        }
+      ]
+    },
+    {
+      "brand": "vivo",
+      "model": "X Fold3",
+      "versions": [
+        {
+          "android": "PD2303_A_17.3.12.7.W10",
+          "kernel": "5.15.197-gb74e9b79ac02-dirty"
+        },
+        {
+          "android": "PD2303_A_17.3.12.1.W10",
+          "kernel": "5.15.197-g94c15ec73c04-dirty"
+        },
+        {
+          "android": "PD2303_A_17.3.11.6.W10",
+          "kernel": "5.15.197-g5458198d6511-dirty"
+        },
+        {
+          "android": "PD2303_A_17.3.11.3.W10",
+          "kernel": "5.15.197-gacd8ec4871c0-dirty"
+        },
+        {
+          "android": "PD2303_A_17.3.10.11.W10",
+          "kernel": "5.15.197-gb2d0b3be1943-dirty"
+        },
+        {
+          "android": "PD2303_A_16.2.19.3.W10",
+          "kernel": "5.15.197-g2f21931e81c3-dirty"
+        },
+        {
+          "android": "PD2303_A_16.2.16.0.W10",
+          "kernel": "5.15.178-g9f2c5111fa14-dirty"
+        }
+      ]
+    },
+    {
+      "brand": "iQOO",
+      "model": "11S",
+      "versions": [
+        {
+          "android": "PD2304_A_16.3.14.2.W10",
+          "kernel": "5.15.197-g1076abcb9e15-dirty"
+        },
+        {
+          "android": "PD2304_A_16.3.13.8.W10",
+          "kernel": "5.15.197-g8cac88b27b18-dirty"
+        },
+        {
+          "android": "PD2304_A_16.3.13.5.W10",
+          "kernel": "5.15.197-gf7e9c3efed1a-dirty"
+        },
+        {
+          "android": "PD2304_A_15.2.12.1.W10",
+          "kernel": "5.15.178-g844f85161cd7-dirty"
+        }
+      ]
+    },
+    {
+      "brand": "iQOO",
+      "model": "Neo9",
+      "versions": [
+        {
+          "android": "PD2338_A_17.3.7.3.W10",
+          "kernel": "5.15.197-gc6c99cf1cdc5-dirty"
+        },
+        {
+          "android": "PD2338_A_17.3.6.17.W10",
+          "kernel": "5.15.197-gf694bc06e61e-dirty"
+        },
+        {
+          "android": "PD2338_A_17.3.6.10.W10",
+          "kernel": "5.15.197-g6f69fe82fbfe-dirty"
+        },
+        {
+          "android": "PD2338_A_16.2.14.2.W10",
+          "kernel": "5.15.197-g7f6cc9256dde-dirty"
+        }
+      ]
+    },
+    {
+      "brand": "iQOO",
+      "model": "Z9",
+      "versions": [
+        {
+          "android": "PD2361_A_16.2.12.7.W10",
+          "kernel": "5.15.197-g00fefc828120-dirty"
+        }
+      ]
+    },
+    {
+      "brand": "vivo",
+      "model": "S19",
+      "versions": [
+        {
+          "android": "PD2364_A_16.2.13.0.W10",
+          "kernel": "5.15.197-g010122ca4b79-dirty"
+        }
+      ]
+    },
+    {
+      "brand": "vivo",
+      "model": "Y300i",
+      "versions": [
+        {
+          "android": "PD2444_A_15.0.23.1.W10",
+          "kernel": "5.10.246-gki-g2b5b84b1610d-dirty"
+        }
+      ]
+    }
+  ]
+}

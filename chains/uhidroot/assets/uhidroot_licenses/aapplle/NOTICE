@@ -1,0 +1,20 @@
+aapplle/uhidroot — CVE-2026-99491 6.6 SM8750 UDP payload (precompiled)
+
+Upstream: https://github.com/aapplle/uhidroot
+License: GPL-2.0 (see LICENSE in this directory).
+
+Bundled upstream release artifacts (aapplle/uhidroot 1.4.2, versionCode 92):
+- tool          SHA-256 412d01660f9c7bed9d014b439843663afebd0cff4909bf118f94240b688499ca
+                133328 B, ARM64 PIE ELF (ET_DYN / EM_AARCH64), unmodified upstream build
+- late-load.sh  upstream SHA-256 ee0f8f0cd240b96521875216fb5f04aa616040fe15215a0ee0d6544787687e4f
+                16996 B; the bundled copy adds two workbench hooks (YH_SAFETY_SCRIPT
+                before guard removal, YH_KSUD_PATH before ksud lookup)
+- profiles/g*.json (39) and index.json under assets/uhidroot_profiles/aapplle are
+  byte-identical to upstream assets/profiles/.
+
+GPL-2.0 corresponding source: upstream 1.4.2 publishes the tool source as
+native/tool/src/tool.c (copied to third_party/uhidroot/tool.c); the bundled
+tool binary is the unmodified upstream build of that source.
+
+AapplleToolCommand.kt (command construction) and the CPU-topology selection are
+adapted from upstream Cve99491Command.kt / CpuTopology.kt (GPL-2.0).

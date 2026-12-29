@@ -1,0 +1,32 @@
+ekcore — CVE-2026-98260 second implementation (ExtractKit, MIT)
+===============================================================
+
+Source: https://github.com/Subtle-profound/ExtractKit
+Snapshot: ExtractKit-main.zip, SHA-256
+  51F23522D487521A336BCE610121BE89D889000302BCD87BD82A132D468A1D0C
+Version: 9.26 / 214 (CHANGELOG through 9.61). License: MIT (see LICENSE).
+
+Files copied byte-identical from payload/src/:
+  cve-2026-98260-uid0.c (before the adaptations below), runtime_cfg.h,
+  device_config.h, trace_layout.h, cve-2026-98937-calib.c.
+
+Assistant adaptations (Yuehong, documented per invariant "ksud only from the
+selected manager"):
+  1. cve-2026-98260-uid0.c: main is renamed to ekcore_main at compile time
+     (CMake COMPILE_DEFINITIONS); EXTRACTKIT_STAGE / EXTRACTKIT_KSUD_PATH are
+     read before the internal "wait" re-exec branch and passed through the
+     execve environment wipe (g_stage_env / g_ksud_env) into the cred child
+     and the ksud worker; write_ksu_script() never writes the embedded
+     fallback when an external stage is configured.
+  2. ksu_stage.h: the upstream embedded stage script is replaced by a
+     fail-closed stub. The production handoff script is the self-only
+     ExtractKit-99491 stage asset (GPL-2.0), staged by the host at runtime
+     and distributed separately under assistant assets uhidroot_stage/ with
+     its own license; it is not linked into this MIT executable.
+  3. cve-2026-98937-calib.c: main renamed to calib98937_main at compile time;
+     exposed as the `calibrate-c` subcommand (KASLR/page_offset calibration
+     only, never privilege escalation).
+
+The upstream prebuilt payloads, honor/perfprobe binaries, Glass* UI, donate
+QR codes, ExtractUserService/IExtractService.aidl and the firmware index are
+not imported.

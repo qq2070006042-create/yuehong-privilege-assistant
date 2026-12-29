@@ -1,0 +1,12 @@
+UHIDRoot Android preparation and upstream execution routes
+
+Boot/OTA calibration source: aapplle-uhidroot, calib/*.kt, backend/CalibRunner.kt, data/ota/*.kt.
+License: GNU GPL version 2, see LICENSE and AAPPLLE-LICENSE.
+Adaptation: package namespace, profile preparation, source-built backend integration, and bounded exact kernel reads.
+
+Additional upstream routes:
+- Yunnijian/CVE-2026-99491, tools/W61821_plant.c + W61821_agent.c and tools/W61258/*.c, GPL-2.0-only. Sources are under manager/src/main/jni/uhidroot/upstream/yunnijian; selected manager package passthrough is modified and dated in each plant source.
+- ChaYeWuu/prague-CVE-2026-99491, src/exploit-prague-99491.c + ksu_symbols.inc, Apache-2.0. Sources are under manager/src/main/jni/uhidroot/upstream/prague.
+- aapplle-uhidroot built-in kernel profile library, GPL-2.0, copied under assistant/src/main/assets/uhidroot_profiles/aapplle.
+
+No precompiled exploit executable is included. The prague route packages the upstream manager-variant kernel modules and ksud payload assets required by that source-built route; they are unmodified upstream files. Full source licenses and attribution notices are in third_party/uhidroot and assistant/src/main/assets/uhidroot_licenses. Source snapshots and SHA-256 values are recorded in the transaction provenance manifest.

@@ -1,0 +1,16 @@
+CVE-2026-99491 6.18.21 (PYB110) port and fixes
+Copyright (C) 2026 Yunnijian
+License: GPL-2.0-only
+
+The 5.15 reference port retained under upstream/CVE-2026-99491 is from:
+https://github.com/woshigenm/CVE-2026-99491
+License: GPL-2.0-only
+
+The 468-entry kernel symbol table is generated from the recovered symbols of
+the exact 6.18.21-android17-5-g7fcbffcad3e1-ab16353812-4k build; addresses are
+not portable to another kernel build.
+
+tools/realcred/ carries the real_cred chain (forged init_cred + ksud
+late-load) and its runner. exp.c derives from the FANXIAOCHAO reference port
+of CVE-2026-99491 and is distributed under GPL-2.0-only like the rest of
+this tree.
